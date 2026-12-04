@@ -1,1 +1,2 @@
-Healthcheck test
+status=healthy
+endpoint=/health
